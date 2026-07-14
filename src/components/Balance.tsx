@@ -1,11 +1,13 @@
 
 import {useAppSelector} from "../app/hooks.ts";
 import Bank from "./Bank.tsx";
+import {useState} from "react";
 
 const Balance = () => {
     const balance = useAppSelector(state => state.balance);
     const quote = useAppSelector(state => state.quote);
-    const info = "Braavos";
+    // const info = {name: "Braavos"};
+    const [info] = useState({name: "Braavos"})
 
     console.log('Rendered Balance component')
 
